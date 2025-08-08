@@ -274,7 +274,6 @@
         true)
       
       (ok item-id))))
-
 ;; Purchase item with quantum verification
 (define-public (purchase-marketplace-item 
   (item-id uint) 
