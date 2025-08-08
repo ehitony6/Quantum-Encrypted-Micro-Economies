@@ -148,7 +148,6 @@
         true)
       
       (ok new-balance))))
-
 ;; Create quantum-locked transaction
 (define-public (create-quantum-transaction 
   (receiver principal) 
