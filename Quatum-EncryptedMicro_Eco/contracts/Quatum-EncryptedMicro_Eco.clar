@@ -231,7 +231,6 @@
 ;; ===========================================
 ;; MICRO-ECONOMY MARKETPLACE
 ;; ===========================================
-
 ;; Data map for marketplace items
 (define-map marketplace-items uint 
   {
