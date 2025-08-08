@@ -73,7 +73,6 @@
 ;; ===========================================
 ;; QUANTUM CRYPTOGRAPHIC FUNCTIONS
 ;; ===========================================
-
 ;; Generate quantum-inspired key using modular exponentiation
 (define-private (generate-quantum-key (seed uint) (entropy uint))
   (let ((base-key (+ seed entropy)))
