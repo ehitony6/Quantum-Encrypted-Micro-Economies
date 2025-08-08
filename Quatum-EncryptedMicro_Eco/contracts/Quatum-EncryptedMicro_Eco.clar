@@ -102,7 +102,6 @@
 ;; ===========================================
 ;; MICRO-ECONOMY CORE FUNCTIONS
 ;; ===========================================
-
 ;; Initialize participant in the micro-economy
 (define-public (join-economy (quantum-signature uint))
   (let ((participant tx-sender)
