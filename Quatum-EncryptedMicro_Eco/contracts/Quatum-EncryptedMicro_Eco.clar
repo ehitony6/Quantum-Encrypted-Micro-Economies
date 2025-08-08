@@ -190,7 +190,6 @@
         true)
       
       (ok quantum-state))))
-
 ;; Execute quantum transaction (requires matching quantum state)
 (define-public (execute-quantum-transaction 
   (sender principal) 
