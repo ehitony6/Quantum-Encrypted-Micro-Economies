@@ -126,6 +126,7 @@
       ;; Set initial balance
       (map-set balances participant u1000)
       (ok quantum-key))))
+
 ;; Mint quantum economy tokens
 (define-public (mint-tokens (recipient principal) (amount uint))
   (begin
@@ -148,6 +149,7 @@
         true)
       
       (ok new-balance))))
+
 ;; Create quantum-locked transaction
 (define-public (create-quantum-transaction 
   (receiver principal) 
